@@ -209,6 +209,28 @@ const cases = [
   ['Show all (3 hidden)', '显示全部（已隐藏 3 项）'],
   ['Reset (2 cleared)', '重置（已清除 2 项）'],
   ['3 tasks running', '3 个任务运行中'],
+  // Settings untranslated audit additions
+  ['Queued messages', '排队消息'],
+  ['Send message', '发送消息'],
+  ['⌘⏎ Sends immediately', '⌘⏎ 立即发送'],
+  ['Enter Queues after the turn', 'Enter 当前轮次结束后发送'],
+  ['⌥⏎ On empty prompt, sends next in queue', '⌥⏎ 输入框为空时，发送队列中的下一条'],
+  ['Disables all safety barriers for maximal iteration velocity.', '关闭所有安全限制，以获得最快的迭代速度。'],
+  ['Clear and friendly', '清晰亲切'],
+  ['Send feedback as user@example.com', '以 user@example.com 的身份发送反馈'],
+  ['Conflicts with "Toggle Sidebar" (managed by application menu)', '与“切换侧栏”冲突（由应用菜单管理）'],
+  ['1,200 / 8,000 tokens (15.0%)', '1,200 / 8,000 tokens（15.0%）'],
+  ['2 active conversations and 1 archived conversation', '2 个进行中的对话和 1 个已归档的对话'],
+  ['This project overrides your global permission settings.', '此项目覆盖了你的全局权限设置。'],
+  // 2.37.0 new UI strings
+  ['React with 👍', '用 👍 回应'],
+  ['and 3 others', '以及另外 3 人'],
+  ['Add & apply', '添加并应用'],
+  ['Enable & apply', '启用并应用'],
+  ["Couldn't load Google Docs link title", '无法加载 Google Docs link 标题'],
+  ["Couldn't load link title", '无法加载链接标题'],
+  ['Upgrade to AI Ultra', '升级至 AI Ultra'],
+  ['Set up in chat', '在对话中设置'],
 ];
 
 let bad = 0;
@@ -292,13 +314,35 @@ const sidecarNewBtn = new MockElement('button', { 'data-testid': 'sidecar-new-bu
   new MockElement('span', { class: 'icon' }),
   new MockText('New'),
 ]);
+const voiceSettingsHint = new MockElement('div', {}, [
+  new MockText('Powered by Gemini Live · '),
+  new MockText('You can change this in'),
+  new MockText(' '),
+  new MockElement('button', {}, [new MockText('Settings')]),
+  new MockText(' '),
+  new MockText('later.'),
+]);
+const permDeleteProjDesc = new MockElement('span', {}, [
+  new MockText('Permanently delete'),
+  new MockText(' '),
+  new MockElement('strong', {}, [new MockText('DemoApp')]),
+  new MockText(' including '),
+  new MockElement('strong', {}, [new MockText('2 active conversations')]),
+  new MockText('.'),
+]);
+const immediateSendBanner = new MockElement('span', {}, [
+  new MockText('Messages now send immediately. Configure in'),
+  new MockText(' '),
+  new MockElement('span', {}, [new MockElement('button', {}, [new MockText('settings')])]),
+  new MockText('.'),
+]);
 
 observerCb([{
   type: 'childList',
   addedNodes: [
     userProjHeader, archivedHeader, activeSelector, emptySelector, userConvRow, untitledConvRow,
     settingsProjBtn, settingsBuiltinBtn, richLi, keybindDesc, customWorkerTitle, genericWorkerTitle,
-    orchestratorModelRow, customNewBadge, sidecarNewBtn,
+    orchestratorModelRow, customNewBadge, sidecarNewBtn, voiceSettingsHint, permDeleteProjDesc, immediateSendBanner,
   ],
 }]);
 
@@ -318,6 +362,9 @@ check('DOM 2.33.0 generic coordinator worker "Subagent" translated', genericWork
 check('DOM model-selector Orchestrator & New badge preserved', orchestratorModelRow.textContent(), 'OrchestratorNew');
 check('DOM customization New badge preserved', customNewBadge.textContent(), 'New');
 check('DOM sidecar-new-button "New" translated to "新建"', sidecarNewBtn.textContent(), '新建');
+check('DOM voice settings hint rich <0> translated', voiceSettingsHint.textContent(), '由 Gemini Live 驱动 · 稍后可在设置中更改。');
+check('DOM delete project rich <0>/<1> translated', permDeleteProjDesc.textContent(), '永久删除 DemoApp（包括其中的 2 个进行中的对话）。');
+check('DOM immediate send banner rich <0> translated', immediateSendBanner.textContent(), '消息现在会立即发送。可在设置中配置。');
 
 // Swarm Board iframe translation layer regression tests
 const swarmEntries = JSON.parse(fs.readFileSync(path.join(root, 'dict', 'swarm.json'), 'utf8')).entries;

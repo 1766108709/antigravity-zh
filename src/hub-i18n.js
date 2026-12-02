@@ -162,9 +162,14 @@
     if (/^\d+[dhms](?:\s+\d+[dhms])*$/i.test(k)) {
       return k.replace(/(\d+)([dhms])/gi, (_, n, u) => `${n} ${SHORT_UNITS[u.toLowerCase()]}`);
     }
-    const d = v.replace(/\b(\d+)\s*(year|month|week|day|hour|minute|min|second|sec)s?\b/gi, (_, n, u) => `${n} ${UNITS[u.toLowerCase()]}`)
-      .replace(/\s*(,|\band\b)\s*/g, ' ').trim();
-    return /[A-Za-z]/.test(d) ? v : d;
+    let matchedUnit = false;
+    const d = v.replace(/\b(\d+)\s*(year|month|week|day|hour|minute|min|second|sec)s?\b/gi, (_, n, u) => {
+      matchedUnit = true;
+      return `${n} ${UNITS[u.toLowerCase()]}`;
+    });
+    if (!matchedUnit) return v;
+    const cleaned = d.replace(/\s*(,|\band\b)\s*/g, ' ').trim();
+    return /[A-Za-z]/.test(cleaned) ? v : cleaned;
   }
 
   function matchSegment(matcher, rawSeg, vals) {
