@@ -85,6 +85,10 @@
    {
     "from": "return { label: 'Reopen Locally', click: () => relaunchWithWslDistro('') };",
     "to": "return { label: '在本机重新打开', click: () => relaunchWithWslDistro('') };"
+   },
+   {
+    "from": "label: item.label || 'Toggle Developer Tools',",
+    "to": "label: item.label || '切换开发者工具',"
    }
   ],
   "dist/ipcHandlers.js": [
@@ -879,6 +883,68 @@
    {
     "from": "id=\"btn-skip\">Explore the new Antigravity</button>",
     "to": "id=\"btn-skip\">开始探索新版 Antigravity</button>"
+   }
+  ],
+  "dist/loadingOverlay.js": [
+   {
+    "from": "minimize: 'Minimize',",
+    "to": "minimize: '最小化',"
+   },
+   {
+    "from": "maximize: 'Maximize',",
+    "to": "maximize: '最大化',"
+   },
+   {
+    "from": "close: 'Close',",
+    "to": "close: '关闭',"
+   }
+  ],
+  "dist/computer/computerTray.js": [
+   {
+    "from": "? 'An agent needs your confirmation'",
+    "to": "? '有智能体需要你的确认'"
+   },
+   {
+    "from": ": 'An agent needs your permission',",
+    "to": ": '有智能体需要你的权限',"
+   }
+  ],
+  "dist/computer/desktopTrayController.js": [
+   {
+    "from": "needs_confirmation: 'Needs confirmation',",
+    "to": "needs_confirmation: '需要确认',"
+   },
+   {
+    "from": "needs_permission: 'Needs permission',",
+    "to": "needs_permission: '需要权限',"
+   },
+   {
+    "from": "in_control: \"You're in control\",",
+    "to": "in_control: '当前由你控制',"
+   },
+   {
+    "from": "working: 'Working',",
+    "to": "working: '运行中',"
+   },
+   {
+    "from": "label: sanitizeTrayLabel(a.actor.label) || 'Agent',",
+    "to": "label: sanitizeTrayLabel(a.actor.label) || '智能体',"
+   },
+   {
+    "from": "label: 'Agent',",
+    "to": "label: '智能体',"
+   },
+   {
+    "from": "items.push({ label: 'Review in Hub', click: () => a.review(r) });",
+    "to": "items.push({ label: '在主界面中查看', click: () => a.review(r) });"
+   },
+   {
+    "from": "label: r.status === 'needs_confirmation' ? 'Deny && Stop' : 'Stop',",
+    "to": "label: r.status === 'needs_confirmation' ? '拒绝并停止' : '停止',"
+   },
+   {
+    "from": "{ id: exports.TRAY_STOP_ALL_ID, label: 'Stop all agents', click: () => a.stopAll() },",
+    "to": "{ id: exports.TRAY_STOP_ALL_ID, label: '停止全部智能体', click: () => a.stopAll() },"
    }
   ]
  }

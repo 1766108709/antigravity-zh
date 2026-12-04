@@ -231,6 +231,24 @@ const cases = [
   ["Couldn't load link title", '无法加载链接标题'],
   ['Upgrade to AI Ultra', '升级至 AI Ultra'],
   ['Set up in chat', '在对话中设置'],
+  // 2.38.0 new UI strings
+  ['Gemini API Key', 'Gemini API 密钥'],
+  ['Saved Gemini API key ending in 9f3a', '已保存尾号为 9f3a 的 Gemini API 密钥'],
+  ['Use banked reset (2 left)', '使用预留重置（剩余 2 次）'],
+  ['Import cookies from Chrome (Default)', '从 Chrome 导入 Cookie（默认）'],
+  ['Import cookies from Chrome (Profile 1)', '从 Chrome 导入 Cookie（Profile 1）'],
+  ['Computer use: app permissions', '电脑操作：应用权限'],
+  ['Always allow Finder (still asks before deleting or sending)', '始终允许 Finder（删除或发送前仍会询问）'],
+  ['You\'re in control — the agent has stopped. Finish in Mail, then message the agent if you want it to continue.', '当前由你控制 — 智能体已停止。请在 Mail 中完成操作，如需智能体继续请发送消息。'],
+  ['Trust folders in DemoProject?', '信任 DemoProject 中的文件夹？'],
+  ['Context window 64% full', '上下文窗口已使用 64%'],
+  ['64% used', '已使用 64%'],
+  ['12,000 of 128,000 tokens', '12,000 / 128,000 tokens'],
+  ['Upload all local (3)', '上传全部本地技能（3）'],
+  ['Live browser', '实时浏览器'],
+  ['Take control', '接管控制'],
+  ['Hide name and email', '隐藏姓名和邮箱'],
+  ['Seasonal touches', '节日装饰效果'],
 ];
 
 let bad = 0;
