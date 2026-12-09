@@ -65,8 +65,8 @@
   ],
   "dist/tray.js": [
    {
-    "from": "            countItem.label =\n                (count > 0 ? `${count}` : 'No') +\n                    ' agent' +\n                    (count === 1 ? '' : 's') +\n                    ' running';",
-    "to": "            countItem.label = count > 0 ? `${count} 个智能体正在运行` : '没有正在运行的智能体';"
+    "from": "function formatRunningAgentsLabel(count) {\n    return ((count > 0 ? `${count}` : 'No') +\n        ' agent' +\n        (count === 1 ? '' : 's') +\n        ' running');\n}",
+    "to": "function formatRunningAgentsLabel(count) {\n    return count > 0 ? `${count} 个智能体正在运行` : '没有正在运行的智能体';\n}"
    }
   ],
   "dist/menu.js": [
@@ -943,8 +943,8 @@
     "to": "label: r.status === 'needs_confirmation' ? '拒绝并停止' : '停止',"
    },
    {
-    "from": "{ id: exports.TRAY_STOP_ALL_ID, label: 'Stop all agents', click: () => a.stopAll() },",
-    "to": "{ id: exports.TRAY_STOP_ALL_ID, label: '停止全部智能体', click: () => a.stopAll() },"
+    "from": "            id: exports.TRAY_STOP_ALL_ID,\n            label: 'Stop all desktop agents',\n            click: () => a.stopAll(),",
+    "to": "            id: exports.TRAY_STOP_ALL_ID,\n            label: '停止全部桌面智能体',\n            click: () => a.stopAll(),"
    }
   ]
  }

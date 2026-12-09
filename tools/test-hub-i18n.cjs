@@ -227,7 +227,7 @@ const cases = [
   ['and 3 others', '以及另外 3 人'],
   ['Add & apply', '添加并应用'],
   ['Enable & apply', '启用并应用'],
-  ["Couldn't load Google Docs link title", '无法加载 Google Docs link 标题'],
+  ["Couldn't load Google Docs link title", '无法加载 Google Docs 链接标题'],
   ["Couldn't load link title", '无法加载链接标题'],
   ['Upgrade to AI Ultra', '升级至 AI Ultra'],
   ['Set up in chat', '在对话中设置'],
@@ -249,6 +249,22 @@ const cases = [
   ['Take control', '接管控制'],
   ['Hide name and email', '隐藏姓名和邮箱'],
   ['Seasonal touches', '节日装饰效果'],
+  // 2.39.0 new UI strings
+  ['Snooze conversation', '推迟此对话'],
+  ['Wake now', '立即唤醒'],
+  ['Waking in 3 hours.', '将在 3 小时后唤醒。'],
+  ['Route to this thread', '发送至此话题'],
+  ['Existing thread found', '找到已有话题'],
+  ['Add MCP server', '添加 MCP 服务器'],
+  ['Sign in with OAuth', '使用 OAuth 登录'],
+  ['Use enterprise SSO', '使用企业单点登录（SSO）'],
+  ['5-hour usage limit reached', '已达到 5 小时使用上限'],
+  ['Window hidden for privacy', '已为保护隐私隐藏窗口'],
+  ['Computer view is unavailable', '电脑视图不可用'],
+  ['Guided model selection', '引导式模型选择'],
+  ['Agent emotes', '智能体表情动效'],
+  ['Checkpoint #3 (Steps 1–5)', '检查点 #3（步骤 1–5）'],
+  ['Model unavailable, retrying in 5s (attempt 2/3)', '模型暂不可用，5 秒后重试（第 2/3 次）'],
 ];
 
 let bad = 0;
