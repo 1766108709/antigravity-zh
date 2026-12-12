@@ -265,6 +265,17 @@ const cases = [
   ['Agent emotes', '智能体表情动效'],
   ['Checkpoint #3 (Steps 1–5)', '检查点 #3（步骤 1–5）'],
   ['Model unavailable, retrying in 5s (attempt 2/3)', '模型暂不可用，5 秒后重试（第 2/3 次）'],
+  // 2.40.0 new UI strings
+  ['Resolve / Return to Inbox', '解决 / 移回收件箱'],
+  ['Rewind to before msg 3', '回退至 msg 3 之前'],
+  ['Out of quota · resets in 2h', '配额已用尽 · 2 小时后重置'],
+  ['Invited by @alice', '由 @alice 邀请'],
+  ['Accept invitation to DemoProj', '接受加入 DemoProj 的邀请'],
+  ['Mute Tab', '将标签页静音'],
+  ['Browser is working', '浏览器正在执行操作'],
+  ['Signed in to Gemini Enterprise', '已登录 Gemini Enterprise'],
+  ['High', null],
+  ['Max', null],
 ];
 
 let bad = 0;

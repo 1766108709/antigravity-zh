@@ -349,14 +349,6 @@
     "to": "this.reportError(err, entry.label, '登录失败', win);"
    },
    {
-    "from": "title: 'Could not restart the SSH server',",
-    "to": "title: '无法重启 SSH 服务器',"
-   },
-   {
-    "from": "message: `${entry.label} still runs Antigravity server ${running}.`,",
-    "to": "message: `${entry.label} 仍在运行 Antigravity 服务器 ${running}。`,"
-   },
-   {
     "from": "buttons: ['Stop Server', 'Cancel'],",
     "to": "buttons: ['停止服务器', '取消'],"
    },
@@ -469,26 +461,6 @@
    {
     "from": ": `${label} reached ${here}. Take over only if that server no longer runs, for example if ${host} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to ${host}.`,",
     "to": ": `${label} 连接到了 ${here}。仅在确认原服务器已不再运行（例如 ${host} 已关机或被替换）时才选择“接管”——若原服务器仍在运行，两个服务器会同时写入相同文件。如需确认，请先连接到 ${host}。`,"
-   },
-   {
-    "from": "const what = terminals === 0 ? 'agent or task' : 'agent, task or terminal';",
-    "to": "const what = terminals === 0 ? '智能体或任务' : '智能体、任务或终端';"
-   },
-   {
-    "from": "buttons: ['Restart', 'Later'],",
-    "to": "buttons: ['重启', '稍后'],"
-   },
-   {
-    "from": "title: 'Restart SSH server',",
-    "to": "title: '重启 SSH 服务器',"
-   },
-   {
-    "from": "message: `${label} is running server ${running}; this app is ${expected}. Restart the server now?`,",
-    "to": "message: `${label} 当前运行的服务端版本为 ${running}，而本应用版本为 ${expected}。要立即重启服务器吗？`,"
-   },
-   {
-    "from": "detail: `Any ${what} still running on it stops. The server starts again with this app's version.`,",
-    "to": "detail: `正在其上运行的任何${what}都将停止，随后服务器将以当前应用的版本重新启动。`,"
    }
   ],
   "dist/remote/sshConfigHosts.js": [
@@ -885,20 +857,6 @@
     "to": "id=\"btn-skip\">开始探索新版 Antigravity</button>"
    }
   ],
-  "dist/loadingOverlay.js": [
-   {
-    "from": "minimize: 'Minimize',",
-    "to": "minimize: '最小化',"
-   },
-   {
-    "from": "maximize: 'Maximize',",
-    "to": "maximize: '最大化',"
-   },
-   {
-    "from": "close: 'Close',",
-    "to": "close: '关闭',"
-   }
-  ],
   "dist/computer/computerTray.js": [
    {
     "from": "? 'An agent needs your confirmation'",
@@ -945,6 +903,20 @@
    {
     "from": "            id: exports.TRAY_STOP_ALL_ID,\n            label: 'Stop all desktop agents',\n            click: () => a.stopAll(),",
     "to": "            id: exports.TRAY_STOP_ALL_ID,\n            label: '停止全部桌面智能体',\n            click: () => a.stopAll(),"
+   }
+  ],
+  "dist/customWindowControls.js": [
+   {
+    "from": "minimize: 'Minimize',",
+    "to": "minimize: '最小化',"
+   },
+   {
+    "from": "maximize: 'Maximize',",
+    "to": "maximize: '最大化',"
+   },
+   {
+    "from": "close: 'Close',",
+    "to": "close: '关闭',"
    }
   ]
  }
