@@ -1,5 +1,5 @@
 {
-  "_comment": "Antigravity 2.40.0 Hub UI Simplified Chinese dictionary (exact strings, {0} templates, and <0> inline-element templates).",
+  "_comment": "Antigravity 2.41.1 Hub UI Simplified Chinese dictionary (exact strings, {0} templates, and <0> inline-element templates).",
   "entries": {
     " ({0} folder was cloned before the failure)": "（失败前已克隆 {0} 个文件夹）",
     " ({0} folders were cloned before the failure)": "（失败前已克隆 {0} 个文件夹）",
@@ -52,6 +52,7 @@
     "1 archived conversation": "1 个已归档的对话",
     "1 banked reset": "1 次预留重置",
     "1 comment": "1 条评论",
+    "1 computer step": "1 个电脑操作步骤",
     "1 cookie": "1 个 Cookie",
     "1 earlier update": "1 条更早的状态更新",
     "1 hidden host": "已隐藏 1 个主机",
@@ -1598,6 +1599,7 @@
     "Failed to delete \"{0}\"": "删除“{0}”失败",
     "Failed to delete API key. Please try again.": "删除 API 密钥失败，请重试。",
     "Failed to delete conversation": "删除对话失败",
+    "Failed to delete plugin.": "删除插件失败。",
     "Failed to delete plugin. Please try again.": "删除插件失败，请重试。",
     "Failed to delete project": "删除项目失败",
     "Failed to delete project: {0}": "删除项目失败：{0}",
@@ -4712,6 +4714,7 @@
     "self · target": "本人 · 目标",
     "server URL": "服务器 URL",
     "server hostname": "服务器主机名",
+    "session closed": "会话已关闭",
     "settings": "设置",
     "the app": "该应用",
     "this project": "此项目",
@@ -4758,6 +4761,7 @@
     "{0} available": "可用 {0}",
     "{0} banked resets": "{0} 次预留重置",
     "{0} comments": "{0} 条评论",
+    "{0} computer steps": "{0} 个电脑操作步骤",
     "{0} cookies": "{0} 个 Cookie",
     "{0} cookies for {1}": "{1} 的 {0} 个 Cookie",
     "{0} could not be stopped: {1}": "无法停止 {0}：{1}",

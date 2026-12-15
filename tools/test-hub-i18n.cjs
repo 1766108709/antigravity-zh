@@ -276,6 +276,10 @@ const cases = [
   ['Signed in to Gemini Enterprise', '已登录 Gemini Enterprise'],
   ['High', null],
   ['Max', null],
+  // 2.41.1 new UI strings
+  ['1 computer step', '1 个电脑操作步骤'],
+  ['5 computer steps', '5 个电脑操作步骤'],
+  ['Failed to delete plugin.', '删除插件失败。'],
 ];
 
 let bad = 0;

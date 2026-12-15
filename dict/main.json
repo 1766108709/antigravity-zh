@@ -461,6 +461,14 @@
    {
     "from": ": `${label} reached ${here}. Take over only if that server no longer runs, for example if ${host} was shut down or replaced: if it still runs, both servers would write the same files. To check, connect to ${host}.`,",
     "to": ": `${label} 连接到了 ${here}。仅在确认原服务器已不再运行（例如 ${host} 已关机或被替换）时才选择“接管”——若原服务器仍在运行，两个服务器会同时写入相同文件。如需确认，请先连接到 ${host}。`,"
+   },
+   {
+    "from": "detail: `Could not load ${label} (${errorDescription || errorCode}).`,",
+    "to": "detail: `无法加载 ${label}（${errorDescription || errorCode}）。`,"
+   },
+   {
+    "from": "detail: `The window stopped unexpectedly (${reason}).`,",
+    "to": "detail: `窗口意外停止（${reason}）。`,"
    }
   ],
   "dist/remote/sshConfigHosts.js": [

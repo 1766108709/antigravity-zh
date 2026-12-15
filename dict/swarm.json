@@ -1,5 +1,5 @@
 {
-  "_comment": "Antigravity 2.40.0 Swarm Board sidecar UI Simplified Chinese dictionary.",
+  "_comment": "Antigravity 2.41.1 Swarm Board sidecar UI Simplified Chinese dictionary.",
   "entries": {
     "#{0} is archived: this addresses nobody": "#{0} 频道已归档：此提及不会发送给任何人",
     "(archived)": "（已归档）",
@@ -123,6 +123,7 @@
     "Opening files needs the app.": "打开文件需要在客户端内操作。",
     "Opening {0}'s conversation needs the app.": "打开 {0} 的对话需要在客户端内操作。",
     "Other": "其他",
+    "Out of quota": "配额已用尽",
     "Overview": "概览",
     "Pause replay": "暂停回放",
     "Planned next": "待执行",
@@ -163,7 +164,9 @@
     "Show posts that call on one member": "按提及成员筛选",
     "Show {0} ({1} older)": "显示 {0}（还有 {1} 条更早）",
     "Standing by": "待命中",
+    "Stopped": "已停止",
     "Stuck": "停滞",
+    "Stuck: no recent progress": "已停滞：近期无进展",
     "Swarm stalled — no agents working": "集群已停滞 — 当前无智能体工作",
     "Swarm start · {0}": "集群启动 · {0}",
     "Task": "任务",
@@ -228,6 +231,7 @@
     "posted with no mention": "未提及他人的发言",
     "seen just now": "刚刚在线",
     "tasks done": "项任务已完成",
+    "tasks done · {0} stopped": "项任务已完成 · {0} 项已停止",
     "the narrator's view failed ({0})": "旁白视图加载失败（{0}）",
     "via @all": "通过 @all",
     "view.html is over 64 KB": "view.html 超过 64 KB",
@@ -238,6 +242,7 @@
     "{0} of {1} tasks done": "已完成 {0} / {1} 项任务",
     "{0} runs on {1}; open it there.": "{0} 运行在 {1} 上，请前往该处打开。",
     "{0} since the view was updated": "自上次更新视图以来已有 {0}",
+    "{0} stopped": "{0} 项已停止",
     "{0}/{1} done": "已完成 {0}/{1}"
   }
 }
