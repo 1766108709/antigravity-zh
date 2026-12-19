@@ -280,6 +280,17 @@ const cases = [
   ['1 computer step', '1 个电脑操作步骤'],
   ['5 computer steps', '5 个电脑操作步骤'],
   ['Failed to delete plugin.', '删除插件失败。'],
+  // 2.42.0 new UI strings
+  ['Pair a new device', '配对新设备'],
+  ['10-digit pairing code', '10 位配对码'],
+  ['Unpair MyPhone (iOS)', '取消配对 MyPhone（iOS）'],
+  ['Stop & send', '停止并发送'],
+  ['Using computer · Finder · Clicking (4s)', '正在操作电脑 · Finder · 正在点击（4 秒）'],
+  ['This chat\'s environment is paused. Click to resume and load media.', '此对话的环境已暂停，点击恢复运行以加载媒体。'],
+  ['Updated DemoPlugin. Paused to review changes.', '已更新 DemoPlugin，已暂停以便审阅变更。'],
+  ['Default Plugins', '默认插件'],
+  ['Allow for 2 hours', '允许 2 小时'],
+  ['Imported 3 cookies from Chrome.', '已从 Chrome 导入 3 个 Cookie。'],
 ];
 
 let bad = 0;

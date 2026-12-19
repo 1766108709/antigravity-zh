@@ -926,6 +926,24 @@
     "from": "close: 'Close',",
     "to": "close: '关闭',"
    }
+  ],
+  "dist/webviewBrowser.js": [
+   {
+    "from": "buttons: ['Allow', 'Block'],",
+    "to": "buttons: ['允许', '阻止'],"
+   },
+   {
+    "from": "title: 'Clipboard access',",
+    "to": "title: '剪贴板访问权限',"
+   },
+   {
+    "from": "message: `${origin} wants to read your clipboard.`,",
+    "to": "message: `${origin} 请求读取你的剪贴板。`,"
+   },
+   {
+    "from": "detail: 'Only allow clipboard access if you expect this site to paste text or data.',",
+    "to": "detail: '仅当你希望此网站读取粘贴内容或数据时才允许访问剪贴板。',"
+   }
   ]
  }
 }
